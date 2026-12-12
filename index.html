@@ -4,11 +4,11 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f7f7f4">
-  <meta name="description" content="Rohith Dhanala is a digital product designer and developer working across UX, websites, software, AI-assisted products, brand design and digital content.">
+  <meta name="description" content="Rohith Dhanala is a Digital Product Builder. He designs and builds web apps, MVPs and software tools, and is currently building ROLU for Mac.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Rohith Dhanala — Digital Product Designer & Developer">
-  <meta property="og:description" content="Part designer. Part developer. Always building. Explore my work, story and freelance services.">
-  <title>Rohith Dhanala — Digital Product Designer & Developer</title>
+  <meta property="og:title" content="Rohith Dhanala | Digital Product Builder">
+  <meta property="og:description" content="I design and build useful software. I’m currently building ROLU, a Mac tool for working with live meeting captions.">
+  <title>Rohith Dhanala | Digital Product Builder</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
@@ -113,6 +113,14 @@
     .phone-result small { display: block; margin-top: 4px; font-size: 10px; color: #63635d; line-height: 1.5; }
     .phone-button { text-align: center; margin-top: 11px; border-radius: 25px; background: #111; color: white; padding: 10px; font-size: 11px; font-weight: 700; }
     .mock-label { position: absolute; bottom: 22px; right: 25px; z-index: 2; font-size: 10px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+    .builder-title { font-size: clamp(3.5rem, 11vw, 10rem); line-height: .91; }
+    .building-link { text-decoration: underline; text-underline-offset: .21em; }
+    .project + .project { margin-top: 24px; }
+    .rolu-stage { min-height: 360px; }
+    #rolu .project-copy h3 { font-size: clamp(3.25rem, 5.6vw, 6rem); }
+    .rolu-stage > .rolu-diagram { position: relative; z-index: 1; width: min(100%, 22rem); display: grid; gap: 14px; justify-items: stretch; }
+    .rolu-diagram-line { background: var(--paper); border: 1px solid var(--line); padding: 14px 16px; font-size: .9rem; font-weight: 600; }
+    .rolu-diagram-arrow { text-align: center; font-size: 1.35rem; line-height: 1; }
     .under-project { display: grid; grid-template-columns: 1fr 1fr; gap: 45px; margin-top: 26px; }
     .under-project p { margin: 0; font-size: 14px; color: var(--muted); }
     .under-project strong { color: var(--ink); }
@@ -190,7 +198,14 @@
       .project { grid-template-columns: 1fr; }
       .project-copy { min-height: 520px; }
       .project-stage { min-height: 515px; }
-      .under-project { grid-template-columns: 1fr; gap: 13px; }
+      .builder-title { font-size: clamp(3.5rem, 11vw, 10rem); line-height: .91; }
+    .building-link { text-decoration: underline; text-underline-offset: .21em; }
+    .project + .project { margin-top: 24px; }
+    .rolu-stage { min-height: 360px; }
+    .rolu-stage > .rolu-diagram { position: relative; z-index: 1; width: min(100%, 22rem); display: grid; gap: 14px; justify-items: stretch; }
+    .rolu-diagram-line { background: var(--paper); border: 1px solid var(--line); padding: 14px 16px; font-size: .9rem; font-weight: 600; }
+    .rolu-diagram-arrow { text-align: center; font-size: 1.35rem; line-height: 1; }
+    .under-project { grid-template-columns: 1fr; gap: 13px; }
       .story-layout { grid-template-columns: 1fr; gap: 28px; }
       .story-aside { position: static; }
       .story-aside blockquote { max-width: 550px; margin: 20px 0 12px; }
@@ -249,11 +264,11 @@
           <span class="label">Hello. I'm Rohith.</span>
           <span class="availability"><span aria-hidden="true"></span>Open to project conversations</span>
         </div>
-        <h1 id="hero-title">I make<br><span class="indent"><em>ideas</em> real.</span></h1>
+        <h1 id="hero-title" class="builder-title">Digital Product <em>Builder</em></h1>
         <div class="hero-bottom">
-          <p class="hero-role">Digital product designer.<br>Software developer.<br>Curious human.</p>
+          <p class="hero-role">Currently building <a href="#rolu" class="building-link">ROLU <span aria-hidden="true">↗</span></a></p>
           <div>
-            <p class="hero-description">From the first messy sketch to the thing that actually works, <strong>I design, build and bring digital ideas to life.</strong> Websites, software, apps, brands and the content around them.</p>
+            <p class="hero-description">I design and build useful software, from first prototypes to working web apps and internal tools. I build my own products and work with clients through <a class="building-link" href="https://theroandco.com/">Ro &amp; Co</a>.</p>
             <div class="actions">
               <a class="button dark" href="#work">View my work <span class="arrow" aria-hidden="true">↗</span></a>
               <a class="button light" href="mailto:rodhanala@gmail.com?subject=Let's%20work%20together">Start a project <span class="arrow" aria-hidden="true">↗</span></a>
@@ -291,10 +306,29 @@
         <div class="section-head">
           <span class="label">02 / Selected work</span>
           <div>
-            <h2 id="work-title">Not every idea<br><em>becomes a business.</em></h2>
-            <p>Some projects are proof of skill. Others are proof of learning. Both belong in the story.</p>
+            <h2 id="work-title">What I’m building.<br><em>What I’ve built.</em></h2>
+            <p>A look at the tools I’m making now and what I learned from earlier projects.</p>
           </div>
         </div>
+        <article class="project" id="rolu" aria-labelledby="rolu-title">
+          <div class="project-copy">
+            <div class="project-status"><span>Studio product</span><span class="pill">In development</span></div>
+            <div>
+              <h3 id="rolu-title">Building ROLU</h3>
+              <p>A Mac tool that puts live meeting captions into the text field you choose, without taking screenshots or copying lines by hand.</p>
+              <p>ROLU inserts the text but never presses Send. You decide what to do with it.</p>
+            </div>
+            <div class="project-foot"><span>Product design / macOS development</span><span>Ro &amp; Co</span></div>
+          </div>
+          <div class="project-stage rolu-stage" aria-hidden="true">
+            <div class="rolu-diagram">
+              <div class="rolu-diagram-line">Live meeting captions</div>
+              <span class="rolu-diagram-arrow">↓</span>
+              <div class="rolu-diagram-line">Your chosen text field</div>
+            </div>
+            <span class="mock-label">How it works</span>
+          </div>
+        </article>
         <article class="project" aria-labelledby="naviparka-title">
           <div class="project-copy">
             <div class="project-status"><span>Independent product experiment</span><span class="pill">Past project · Closed</span></div>
